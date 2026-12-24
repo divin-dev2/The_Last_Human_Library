@@ -1,0 +1,265 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Last Human Library</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="navbar">
+  <a href="#" class="logo">THE LAST<br>HUMAN LIBRARY<span>.</span></a>
+
+  <nav id="navLinks">
+    <a href="#home">Home</a>
+    <a href="#explore">Explore</a>
+    <a href="#stories">Stories</a>
+    <a href="#about">Our Mission</a>
+  </nav>
+
+  <button class="nav-btn" onclick="document.getElementById('explore').scrollIntoView({behavior:'smooth'})">
+   <a href="login.html" class="nav-cta">Login ↗</a>
+  </button>
+  
+
+  <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">☰</button>
+</header>
+
+<main>
+
+<section class="hero" id="home">
+
+  <canvas id="library3D"></canvas>
+
+  <div class="hero-image">
+    <img
+      src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?w=1800"
+      alt="Grand ancient library"
+    >
+  </div>
+
+  <div class="hero-content">
+
+    <span class="eyebrow">
+      ✦ THE SANCTUARY OF HUMAN KNOWLEDGE
+    </span>
+
+    <h1>
+      THE LAST<br>
+      HUMAN <span>LIBRARY.</span>
+    </h1>
+
+    <p class="hero-description">
+      Beyond time, beyond generations.
+      Discover the memories, wisdom and stories
+      that preserve the soul of humanity.
+    </p>
+
+    <div class="hero-actions">
+      <button class="primary-btn" id="heroEnterBtn">
+    Enter The Library
+</button>
+
+      <a href="#about" class="secondary-btn">
+        Discover Our Mission ↓
+      </a>
+    </div>
+
+    <div class="hero-bottom">
+      <span>EST. FOR HUMANITY · ARCHIVE 001</span>
+      <span>SCROLL TO DISCOVER ↓</span>
+    </div>
+
+  </div>
+
+  <div class="hero-decoration">✦</div>
+
+</section>
+
+
+<section class="intro" id="about">
+  <span class="section-label">01 — OUR PURPOSE</span>
+  <h2>A home for everything<br>that makes us <em>human.</em></h2>
+  <p>
+    The Last Human Library is a digital sanctuary for the
+    memories, wisdom, creativity and discoveries of humanity.
+    Every story matters. Every voice deserves to be remembered.
+  </p>
+</section>
+
+<section class="explore" id="explore">
+  <div class="section-heading">
+    <div>
+      <span class="section-label">02 — THE COLLECTION</span>
+      <h2>Explore the <em>unknown.</em></h2>
+    </div>
+    <p>Four doors. Endless discoveries.<br>Choose where your journey begins.</p>
+  </div>
+
+  <div class="category-grid">
+    <article class="category-card history">
+      <span>01 / PAST</span>
+      <h3>History &<br>Memories</h3>
+      <a href="#stories">Discover ↗</a>
+    </article>
+
+    <article class="category-card science">
+      <span>02 / FUTURE</span>
+      <h3>Science &<br>Discovery</h3>
+      <a href="#stories">Discover ↗</a>
+    </article>
+
+    <article class="category-card humans">
+      <span>03 / PEOPLE</span>
+      <h3>Human<br>Stories</h3>
+      <a href="#stories">Discover ↗</a>
+    </article>
+
+    <article class="category-card art">
+      <span>04 / CREATION</span>
+      <h3>Art &<br>Creativity</h3>
+      <a href="#stories">Discover ↗</a>
+    </article>
+
+
+<!-- 05 / ARTIFICIAL INTELLIGENCE -->
+<article class="category-card ai-card">
+
+    <span>05 / INTELLIGENCE</span>
+
+    <h3>Artificial Intelligence & Future</h3>
+
+    <p>
+        Discover how AI transforms human life,
+        technology, creativity, and the future
+        of intelligent machines.
+    </p>
+
+    <a href="#stories">Discover ↗</a>
+
+</article>
+
+  </div>
+</section>
+
+<section class="stories" id="stories">
+  <span class="section-label">03 — FEATURED ARCHIVE</span>
+  <h2>Stories worth <em>saving.</em></h2>
+
+  <div class="story-grid">
+    <article class="story-card">
+      <img src="https://images.unsplash.com/photo-1476275466078-4007374efbbe?w=700" alt="Old books">
+      <span>MEMORY / 001</span>
+      <h3>The forgotten pages</h3>
+      <p>Every old page carries a piece of our past.</p>
+    </article>
+
+    <article class="story-card">
+      <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?w=700" alt="Science laboratory">
+      <span>DISCOVERY / 002</span>
+      <h3>The curious minds</h3>
+      <p>Discoveries that changed how we see the world.</p>
+    </article>
+
+    <article class="story-card">
+      <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?w=700" alt="Human portrait">
+      <span>HUMANITY / 003</span>
+      <h3>Voices of humanity</h3>
+      <p>Real people. Real experiences. Timeless stories.</p>
+    </article>
+
+
+<!-- NEW FEATURED STORY -->
+
+<!-- NEW FEATURED STORY WITH PHOTO -->
+<article class="story-card">
+
+    <img
+        src="img1.jpeg"
+        alt="Wisdom of generations"
+        class="story-image"
+    >
+
+    <span>04 / WISDOM</span>
+
+    <h3>The Wisdom of Generations</h3>
+
+    <p>
+        Discover forgotten lessons, traditions,
+        and life experiences passed from one
+        generation to another.
+    </p>
+</article>
+
+
+  </div>
+</section>
+
+<section class="quote">
+  <span>✳ A MESSAGE TO THE FUTURE</span>
+  <h2>"A civilization does not disappear<br>when its people leave.<br>It disappears when its stories<br>are forgotten."</h2>
+</section>
+
+<footer>
+  <h2>THE LAST HUMAN LIBRARY<span>.</span></h2>
+  <p>Preserve the past. Inspire the future.</p>
+  <span>© 2026 THE LAST HUMAN LIBRARY</span>
+</footer>
+</main>
+
+
+<!-- GOLDEN LIBRARY ENTRANCE -->
+<div class="library-entrance" id="libraryEntrance">
+
+    <div class="entrance-background"></div>
+
+    <div class="entrance-content">
+
+        <p class="entrance-subtitle">
+            WELCOME TO THE ARCHIVE
+        </p>
+
+        <h1>THE LAST HUMAN LIBRARY</h1>
+
+        <p>
+            Every human has a story. Every story deserves to live forever.
+        </p>
+
+        <div class="golden-door-container">
+
+            <div class="golden-door left-door"></div>
+
+            <div class="golden-door right-door"></div>
+
+            <div class="door-light"></div>
+
+        </div>
+
+        <button class="primary-btn" id="enterArchiveBtn">
+            ENTER THE ARCHIVE
+        </button>
+
+        <button class="close-entrance" id="closeEntranceBtn">
+            RETURN TO HOMEPAGE
+        </button>
+
+    </div>
+</div>
+
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"></script>
+
+    <!-- GSAP ScrollTrigger -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js"></script>
+
+    <!-- Existing JavaScript -->
+    <script src="script.js"></script>
+
+    <!-- Three.js animation -->
+    <script type="module" src="cinematic.js"></script>
+
+</body>
+</html>

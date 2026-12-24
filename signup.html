@@ -1,0 +1,163 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up | The Last Human Library</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: Georgia, serif;
+            background:
+                linear-gradient(rgba(10,20,15,.85), rgba(10,20,15,.9)),
+                url("library-bg.jpg") center/cover no-repeat;
+            color: #f3e9d2;
+            padding: 25px 0;
+        }
+
+        .signup-box {
+            width: 90%;
+            max-width: 440px;
+            padding: 38px;
+            background: rgba(23,27,24,.96);
+            border: 1px solid #c99b42;
+            border-radius: 12px;
+            box-shadow: 0 0 35px rgba(212,166,74,.2);
+        }
+
+        h1 {
+            color: #d4a64a;
+            text-align: center;
+            margin-bottom: 12px;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #d7c9a8;
+            margin-bottom: 25px;
+            font-size: 14px;
+        }
+
+        label {
+            display: block;
+            margin: 15px 0 8px;
+        }
+
+        input {
+            width: 100%;
+            padding: 13px;
+            background: #263d32;
+            border: 1px solid #8b6b45;
+            border-radius: 5px;
+            color: white;
+            outline: none;
+        }
+
+        input:focus {
+            border-color: #e5bd62;
+        }
+
+        button {
+            width: 100%;
+            margin-top: 25px;
+            padding: 14px;
+            background: #d4a64a;
+            color: #17251d;
+            border: none;
+            border-radius: 5px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #edc66e;
+        }
+
+        .back {
+            display: block;
+            text-align: center;
+            margin-top: 20px;
+            color: #d4a64a;
+            text-decoration: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="signup-box">
+
+        <h1>Join the Library</h1>
+
+        <p class="subtitle">
+            Create your account and discover human knowledge.
+        </p>
+
+        <form id="signupForm">
+
+            <label>Full Name</label>
+            <input type="text" placeholder="Enter your name" required>
+
+            <label>Email Address</label>
+            <input type="email" placeholder="Enter your email" required>
+
+            <label>Password</label>
+            <input type="password" id="password"
+                   placeholder="Create a password"
+                   minlength="8" required>
+
+            <label>Confirm Password</label>
+            <input type="password" id="confirmPassword"
+                   placeholder="Confirm your password"
+                   minlength="8" required>
+
+            <button type="submit">CREATE ACCOUNT</button>
+
+        </form>
+
+        <a href="login.html" class="back">
+            Already have an account? Login
+        </a>
+
+        <a href="index.html" class="back">
+            ← Back to Homepage
+        </a>
+
+    </div>
+
+    <script>
+        document.getElementById("signupForm")
+        .addEventListener("submit", function(event) {
+
+            event.preventDefault();
+
+            const password =
+                document.getElementById("password").value;
+
+            const confirmPassword =
+                document.getElementById("confirmPassword").value;
+
+            if (password !== confirmPassword) {
+                alert("Passwords do not match!");
+                return;
+            }
+
+            alert("Account created successfully!");
+
+            window.location.href = "login.html";
+        });
+    </script>
+
+</body>
+</html>
